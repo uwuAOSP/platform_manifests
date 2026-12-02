@@ -1119,4 +1119,5 @@
   </project>
   <!-- END open-source projects -->
 
+  <include name="snippets/webview.xml" />
 </manifest>
