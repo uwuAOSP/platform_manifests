@@ -1119,5 +1119,6 @@
   </project>
   <!-- END open-source projects -->
 
+  <include name="snippets/remove.xml" />
   <include name="snippets/webview.xml" />
 </manifest>

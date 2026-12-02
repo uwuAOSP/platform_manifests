@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+  SPDX-FileCopyrightText: The uwuAOSP Project
+  SPDX-License-Identifier: Apache-2.0
+  -->
+  <remove-project name="platform/developers/samples/android" />
+  <remove-project name="device/amlogic/yukawa" />
+  <remove-project name="device/amlogic/yukawa-kernel" />
+  <remove-project name="device/google/common/etm" />
+  <remove-project name="device/linaro/dragonboard" />
+  <remove-project name="device/linaro/dragonboard-kernel" />
+  <remove-project name="device/linaro/hikey" />
+  <remove-project name="device/linaro/hikey-kernel" />
+  <remove-project name="platform/external/coreboot" />
+  <remove-project name="platform/external/chromium-webview" />
+  <remove-project name="platform/hardware/invensense" />
+</manifest>

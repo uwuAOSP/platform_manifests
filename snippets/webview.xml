@@ -8,7 +8,6 @@
           fetch="https://github.com/LineageOS/"
           revision="refs/heads/lineage-24.0"
           review="https://review.lineageos.org/" />
-  <remove-project name="platform/external/chromium-webview" />
   <project path="external/chromium-webview/patches" name="android_external_chromium-webview_patches" groups="pdk" revision="main" remote="LineageOS">
     <linkfile src="os_pickup.bp" dest="external/chromium-webview/Android.bp" />
     <linkfile src="README" dest="external/chromium-webview/README" />
