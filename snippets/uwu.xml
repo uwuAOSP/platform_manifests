@@ -4,4 +4,9 @@
   
   <!-- vendor -->
   <project path="vendor/uwu" name="platform_vendor_uwu" remote="uwuAOSP" />
+
+  <!-- meow -->
+  <project path="external/runa" name="platform_external_runa" remote="uwuAOSP" />
+  <project path="uwuCLI" name="uwuCLI" remote="uwuAOSP" />
+  <project path="vendor/uwu-prebuilts" name="platform_vendor_uwu-prebuilts" remote="uwuAOSP" />
 </manifest>
