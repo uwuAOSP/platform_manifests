@@ -4,6 +4,7 @@
   
   <!-- vendor -->
   <project path="vendor/uwu" name="platform_vendor_uwu" remote="uwuAOSP" />
+  <project path="vendor/uwu-versions" name="platform_vendor_uwu-versions" remote="uwuAOSP" revision="refs/heads/main" />
 
   <!-- meow -->
   <project path="external/runa" name="platform_external_runa" remote="uwuAOSP" />
