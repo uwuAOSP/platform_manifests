@@ -1123,4 +1123,5 @@
   <include name="snippets/webview.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/uwu.xml" />
+  <include name="snippets/uwu-external.xml" />
 </manifest>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+  SPDX-FileCopyrightText: The uwuAOSP Project
+  SPDX-License-Identifier: Apache-2.0
+  -->
+  <remote name="uwuAOSP-external" fetch="https://github.com/uwuAOSP-external/" revision="refs/heads/uwu-17.2" />
+
+  <remove-project name="platform/bionic" path="bionic" />
+  <project path="bionic" name="android_bionic" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="android_device_lineage_sepolicy" path="device/lineage/sepolicy" />
+  <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/avb" path="external/avb" />
+  <project path="external/avb" name="android_external_avb" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/dng_sdk" path="external/dng_sdk" />
+  <project path="external/dng_sdk" name="android_external_dng_sdk" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/dtc" path="external/dtc" />
+  <project path="external/dtc" name="android_external_dtc" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/e2fsprogs" path="external/e2fsprogs" />
+  <project path="external/e2fsprogs" name="android_external_e2fsprogs" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/gptfdisk" path="external/gptfdisk" />
+  <project path="external/gptfdisk" name="android_external_gptfdisk" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/libjxl" path="external/libjxl" />
+  <project path="external/libjxl" name="android_external_libjxl" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/mksh" path="external/mksh" />
+  <project path="external/mksh" name="android_external_mksh" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/tinycompress" path="external/tinycompress" />
+  <project path="external/tinycompress" name="android_external_tinycompress" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/external/zstd" path="external/zstd" />
+  <project path="external/zstd" name="android_external_zstd" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/hardware/libhardware" path="hardware/libhardware" />
+  <project path="hardware/libhardware" name="android_hardware_libhardware" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="android_hardware_lineage_compat" path="hardware/lineage/compat" />
+  <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/hardware/nxp/nfc" path="hardware/nxp/nfc" />
+  <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8250/audio" />
+  <project path="hardware/qcom-caf/sm8250/audio" name="android_hardware_qcom_audio" groups="qcom,kona" remote="uwuAOSP-external" revision="refs/heads/uwu-17.2-caf-sm8250" />
+
+  <remove-project name="android_hardware_qcom_wlan" path="hardware/qcom-caf/wlan" />
+  <project path="hardware/qcom-caf/wlan" name="android_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" remote="uwuAOSP-external" revision="refs/heads/uwu-17.2-caf" />
+
+  <remove-project name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" />
+  <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" groups="qcom_wlan,pdk-qcom" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/hardware/samsung/nfc" path="hardware/samsung/nfc" />
+  <project path="hardware/samsung/nfc" name="android_hardware_samsung_nfc" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/hardware/st/nfc" path="hardware/st/nfc" />
+  <project path="hardware/st/nfc" name="android_hardware_st_nfc" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="kernel/configs" path="kernel/configs" />
+  <project path="kernel/configs" name="android_kernel_configs" groups="vts,pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/packages/modules/Bluetooth" path="packages/modules/Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/packages/modules/Connectivity" path="packages/modules/Connectivity" />
+  <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/packages/modules/Wifi" path="packages/modules/Wifi" />
+  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/packages/modules/adb" path="packages/modules/adb" />
+  <project path="packages/modules/adb" name="android_packages_modules_adb" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="android_packages_resources_devicesettings" path="packages/resources/devicesettings" />
+  <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/packages/services/DeviceAsWebcam" path="packages/services/DeviceAsWebcam" />
+  <project path="packages/services/DeviceAsWebcam" name="android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/bpf" path="system/bpf" />
+  <project path="system/bpf" name="android_system_bpf" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/chre" path="system/chre" />
+  <project path="system/chre" name="android_system_chre" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/extras" path="system/extras" />
+  <project path="system/extras" name="android_system_extras" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/fs/fs_mgr" path="system/fs/fs_mgr" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/libziparchive" path="system/libziparchive" />
+  <project path="system/libziparchive" name="android_system_libziparchive" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/logging" path="system/logging" />
+  <project path="system/logging" name="android_system_logging" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/media" path="system/media" />
+  <project path="system/media" name="android_system_media" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/memory/libion" path="system/memory/libion" />
+  <project path="system/memory/libion" name="android_system_memory_libion" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/update_engine" path="system/update_engine" />
+  <project path="system/update_engine" name="android_system_update_engine" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="platform/system/vold" path="system/vold" />
+  <project path="system/vold" name="android_system_vold" groups="pdk" remote="uwuAOSP-external" />
+
+  <remove-project name="android_vendor_qcom_opensource_core-utils-sys" path="vendor/qcom/opensource/core-utils-sys" />
+  <project path="vendor/qcom/opensource/core-utils-sys" name="android_vendor_qcom_opensource_core-utils-sys" groups="qcom,qssi" remote="uwuAOSP-external" />
+
+  <remove-project name="android_vendor_qcom_opensource_core-utils-vendor" path="vendor/qcom/opensource/core-utils-vendor" />
+  <project path="vendor/qcom/opensource/core-utils-vendor" name="android_vendor_qcom_opensource_core-utils-vendor" groups="qcom,kaanapali-vendor" remote="uwuAOSP-external" />
+
+  <remove-project name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" />
+  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,lahaina" remote="uwuAOSP-external" revision="refs/heads/uwu-17.2-legacy-um" />
+
+  <remove-project name="android_vendor_qcom_opensource_display" path="vendor/qcom/opensource/display" />
+  <project path="vendor/qcom/opensource/display" name="android_vendor_qcom_opensource_display" groups="qcom" remote="uwuAOSP-external" />
+
+  <remove-project name="android_vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" />
+  <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" remote="uwuAOSP-external" />
+</manifest>
