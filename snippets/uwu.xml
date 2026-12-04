@@ -6,6 +6,9 @@
   <project path="frameworks/av" name="platform_frameworks_av" groups="pdk,sysui-studio" remote="uwuAOSP" />
   <project path="frameworks/native" name="platform_frameworks_native" groups="pdk,sysui-studio" remote="uwuAOSP" />
 
+  <!-- System -->
+  <project path="system/sepolicy" name="platform_system_sepolicy" groups="pdk" remote="uwuAOSP" />
+
   <!-- vendor -->
   <project path="vendor/uwu" name="platform_vendor_uwu" remote="uwuAOSP" />
   <project path="vendor/uwu-versions" name="platform_vendor_uwu-versions" remote="uwuAOSP" revision="refs/heads/main" />

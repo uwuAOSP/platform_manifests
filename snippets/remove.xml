@@ -17,4 +17,5 @@
   <remove-project name="platform/frameworks/av" path="frameworks/av" />
   <remove-project name="platform/frameworks/native" path="frameworks/native" />
   <remove-project name="platform/hardware/invensense" />
+  <remove-project name="platform/system/sepolicy" path="system/sepolicy" />
 </manifest>
