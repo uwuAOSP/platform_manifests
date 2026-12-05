@@ -4,6 +4,9 @@
   SPDX-FileCopyrightText: The uwuAOSP Project
   SPDX-License-Identifier: Apache-2.0
   -->
+  <remove-project name="platform/build" path="build/make" />
+  <remove-project name="platform/build/blueprint" path="build/blueprint" />
+  <remove-project name="platform/build/soong" path="build/soong" />
   <remove-project name="platform/developers/samples/android" />
   <remove-project name="device/amlogic/yukawa" />
   <remove-project name="device/amlogic/yukawa-kernel" />
