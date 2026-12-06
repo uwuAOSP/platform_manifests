@@ -18,6 +18,7 @@
   <remove-project name="platform/external/coreboot" />
   <remove-project name="platform/external/chromium-webview" />
   <remove-project name="platform/frameworks/av" path="frameworks/av" />
+  <remove-project name="platform/frameworks/base" path="frameworks/base" />
   <remove-project name="platform/frameworks/native" path="frameworks/native" />
   <remove-project name="platform/hardware/invensense" />
   <remove-project name="platform/system/sepolicy" path="system/sepolicy" />
