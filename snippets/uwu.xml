@@ -3,6 +3,9 @@
    <remote name="uwuAOSP"
 	   fetch="https://github.com/uwuAOSP"
 	   revision="refs/heads/uwu-17.0" />
+   <remote name="uwuAOSP-external"
+	   fetch="https://github.com/uwuAOSP-external"
+	   revision="refs/heads/17.0" />
    
    <project path="build/make" name="platform_build_make" groups="pdk,sysui-studio" remote="uwuAOSP">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -51,6 +54,14 @@
    <project path="packages/apps/uwuPrism" name="platform_packages_apps_uwuPrism" remote="uwuAOSP" />
    <project path="packages/apps/uwuSettingsExt" name="platform_packages_apps_uwuSettingsExt" remote="uwuAOSP" />
    <project path="packages/apps/uwuTWSSpace" name="platform_packages_apps_uwuTWSSpace" remote="uwuAOSP" />
+
+   <!-- Security-patched AOSP forks (diverged from android-17.0.0_r1) -->
+   <project path="art" name="android_art" groups="pdk" remote="uwuAOSP-external" />
+   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" groups="pdk" remote="uwuAOSP-external" />
+   <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
+   <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
+   <project path="packages/providers/TelephonyProvider" name="android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
+   <project path="packages/services/Telephony" name="android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="uwuAOSP-external" />
 
    <!-- GMS -->
    <project path="vendor/pixel/clocks" name="PixelOS-AOSP/proprietary_vendor_pixel_clocks" remote="gitlab" />
