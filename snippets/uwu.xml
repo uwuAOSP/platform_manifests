@@ -42,7 +42,6 @@
    <project path="uwu-sdk" name="platform_uwu-sdk" remote="uwuAOSP" />
    <project path="uwuCLI" name="uwuCLI" remote="uwuAOSP" />
 
-   <project path="packages/apps/CatShare" name="platform_packages_apps_CatShare" remote="uwuAOSP" />
    <project path="packages/apps/ColumbusService" name="platform_packages_apps_ColumbusService" remote="uwuAOSP" />
    <project path="packages/apps/Kotj" name="Kotj" remote="uwuAOSP" />
    <project path="packages/apps/LyricFetchExt" name="platform_packages_apps_LyricFetchExt" remote="uwuAOSP" />
@@ -53,6 +52,7 @@
    <project path="packages/apps/uwuClocks" name="platform_packages_apps_uwuClocks" remote="uwuAOSP" />
    <project path="packages/apps/uwuPrism" name="platform_packages_apps_uwuPrism" remote="uwuAOSP" />
    <project path="packages/apps/uwuSettingsExt" name="platform_packages_apps_uwuSettingsExt" remote="uwuAOSP" />
+   <project path="packages/apps/uwuShare" name="platform_packages_apps_uwuShare" remote="uwuAOSP" />
    <project path="packages/apps/uwuTWSSpace" name="platform_packages_apps_uwuTWSSpace" remote="uwuAOSP" />
 
    <!-- Security-patched AOSP forks (diverged from android-17.0.0_r1) -->
