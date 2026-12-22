@@ -10,6 +10,5 @@
   <project path="vendor/pixel/extract-utils" name="PixelOS-AOSP/android_vendor_pixel_extract-utils" remote="gitlab" revision="seventeen" >
     <linkfile src="extract-all.sh" dest="vendor/pixel/extract-all.sh" />
   </project>
-  <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" />
   <project path="vendor/pixel/sounds" name="PixelOS-AOSP/proprietary_vendor_pixel_sounds" remote="gitlab" />
 </manifest>

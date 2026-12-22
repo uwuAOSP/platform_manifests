@@ -64,5 +64,7 @@
 
    <!-- GMS -->
    <project path="vendor/pixel/clocks" name="PixelOS-AOSP/proprietary_vendor_pixel_clocks" remote="gitlab" />
+   <project path="vendor/pixel/configs" name="platform_vendor_pixel_configs" remote="uwuAOSP" />
+   <project path="vendor/pixel/prebuilts" name="platform_vendor_pixel_prebuilts" remote="uwuAOSP" clone-depth="1" />
    <project path="vendor/pixel/themepicker" name="platform_vendor_pixel_themepicker" remote="uwuAOSP" />
 </manifest>
