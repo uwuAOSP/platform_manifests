@@ -49,7 +49,7 @@
    <project path="packages/apps/WallpaperPicker2" name="platform_packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="uwuAOSP" />
    <project path="packages/apps/Updater" name="platform_packages_apps_Updater" remote="uwuAOSP" />
    <project path="packages/apps/uwuClocks" name="platform_packages_apps_uwuClocks" remote="uwuAOSP" />
-   <project path="packages/apps/uwuPrism" name="platform_packages_apps_uwuPrism" remote="uwuAOSP" />
+   <project path="packages/apps/uwuPrism2" name="platform_packages_apps_uwuPrism2" remote="uwuAOSP" />
    <project path="packages/apps/uwuSettingsExt" name="platform_packages_apps_uwuSettingsExt" remote="uwuAOSP" />
    <project path="packages/apps/uwuShare" name="platform_packages_apps_uwuShare" remote="uwuAOSP" />
    <project path="packages/apps/uwuTWSSpace" name="platform_packages_apps_uwuTWSSpace" remote="uwuAOSP" />
