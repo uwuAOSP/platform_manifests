@@ -19,8 +19,6 @@
   <project path="build/soong" name="platform_build_soong" groups="pdk,tradefed,sysui-studio" remote="uwuAOSP" />
    <project path="external/runa" name="platform_external_runa" remote="uwuAOSP" />
    <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="uwuAOSP" />
-   <project path="external/leptonica" name="platform_external_leptonica" remote="uwuAOSP" revision="refs/heads/uwu-16.2" />
-   <project path="external/tesseract" name="platform_external_tesseract" remote="uwuAOSP" revision="refs/heads/uwu-16.2" />
    <project path="frameworks/av" name="platform_frameworks_av" groups="pdk,sysui-studio" remote="uwuAOSP" />
    <project path="frameworks/base" name="platform_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="uwuAOSP" />
    <project path="frameworks/libs/systemui" name="platform_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="uwuAOSP" />
